@@ -363,7 +363,10 @@
 
             </div>
 
+
+             <!-- Right Hero Image Transition Carousel with Floating Glassmorphism Overlay -->
             <!-- Right Hero Image Transition Carousel with Floating Glassmorphism Overlay -->
+
             <div class="lg:col-span-6 relative mt-4 lg:mt-0">
               <div id="hero-carousel" class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white h-[360px] sm:h-[420px] bg-brand-900 group">
                 <!-- Slide 1: Primary Cooperative Members -->
@@ -375,28 +378,28 @@
                 />
                 <!-- Slide 2: Cooperative Community Assembly -->
                 <img 
-                  src="palcon_dairy_group.jpg" 
+                  src="palcon-logo-1.jpg"
                   alt="Palcon Dairy Multi-Purpose Cooperative Community Assembly" 
                   class="hero-slide w-full h-full object-cover object-top"
                   onerror="this.onerror=null; this.src='https://placehold.co/800x600/0BA652/ffffff?text=Cooperative+Members';"
                 />
                 <!-- Slide 3: Provincial Recognition Award -->
                 <img 
-                  src="palcon_award.jpg" 
+                  src="da-plaque-nov2026.jpg"
                   alt="Palcon Dairy MPC Plaque of Recognition - Province of Quezon" 
                   class="hero-slide w-full h-full object-cover object-top"
                   onerror="this.onerror=null; this.src='https://placehold.co/800x600/0BA652/ffffff?text=Quezon+Recognition';"
                 />
                 <!-- Slide 4: 50th Gawad Saka National Finalist -->
                 <img 
-                  src="gemma_chavez.jpg" 
+                  src="gemma-chavez-award.jpg"
                   alt="Gemma E. Chavez - 50th Gawad Saka National Finalist" 
                   class="hero-slide w-full h-full object-cover object-top"
                   onerror="this.onerror=null; this.src='https://placehold.co/800x600/0BA652/ffffff?text=Gawad+Saka+Finalist';"
                 />
                 <!-- Slide 5: Cluster Development Plan Presentation -->
                 <img 
-                  src="cluster_development_plan_presentation.jpg" 
+                  src="cluster-development-plan.jpg"
                   alt="Cluster Development Plan Presentation and Certification" 
                   class="hero-slide w-full h-full object-cover object-top"
                   onerror="this.onerror=null; this.src='https://placehold.co/800x600/0BA652/ffffff?text=Cluster+Development+Plan';"
@@ -666,7 +669,7 @@
             <p class="text-gray-600 text-sm sm:text-base mt-2" id="stories-sub">Real inspiring journeys from our local dairy farmers whose lives were transformed through cooperative support, fair milk pricing, and accessible micro-finance.</p>
           </div>
 
-          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div id="farmer-stories-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8">
             
             <div class="bg-[#f0f7f2] rounded-3xl p-6 sm:p-8 border border-brand-200 shadow-xs hover:shadow-md transition flex flex-col justify-between relative group">
               <div>
@@ -1090,235 +1093,237 @@
           </div>
 
           <!-- Moving Awards & Plaques Banner Strip -->
-          <div>
-            <div class="flex items-center justify-between mb-3 px-1">
-              <span class="text-xs font-bold uppercase tracking-wider text-[#0BA652] flex items-center gap-1.5">
-                <i data-lucide="gallery-horizontal-end" class="w-4 h-4"></i> Official Plaques, Trophies & Certificates Showcase
-              </span>
-              <div class="flex items-center gap-2">
-                <span class="hidden sm:inline text-[11px] text-gray-500">Hover to pause • Click any award to enlarge</span>
-                <button type="button" id="awards-marquee-toggle" onclick="toggleAwardsMarquee()" class="text-[11px] font-bold text-brand-800 bg-brand-100 hover:bg-brand-200 px-3 py-1 rounded-full transition flex items-center gap-1 cursor-pointer">
-                  <i data-lucide="pause" id="awards-marquee-icon" class="w-3 h-3"></i>
-                  <span id="awards-marquee-label">Pause Strip</span>
-                </button>
-              </div>
-            </div>
+development
+<div>
+  <div class="flex items-center justify-between mb-3 px-1">
+    <span class="text-xs font-bold uppercase tracking-wider text-[#0BA652] flex items-center gap-1.5">
+      <i data-lucide="gallery-horizontal-end" class="w-4 h-4"></i> Official Plaques, Trophies &amp; Certificates Showcase
+    </span>
+    <div class="flex items-center gap-2">
+      <span class="hidden sm:inline text-[11px] text-gray-500">Hover to pause • Click any award to enlarge</span>
+      <button type="button" id="awards-marquee-toggle" onclick="toggleAwardsMarquee()" class="text-[11px] font-bold text-brand-800 bg-brand-100 hover:bg-brand-200 px-3 py-1 rounded-full transition flex items-center gap-1 cursor-pointer">
+        <i data-lucide="pause" id="awards-marquee-icon" class="w-3 h-3"></i>
+        <span id="awards-marquee-label">Pause Strip</span>
+      </button>
+    </div>
+  </div>
 
-            <div class="awards-marquee-wrapper py-2 rounded-2xl bg-gradient-to-r from-brand-50/60 via-white to-brand-50/60 border border-brand-100">
-              <div id="awards-marquee-track" class="awards-marquee-track px-2">
-                <!-- Primary Set -->
+  <div class="awards-marquee-wrapper py-2 rounded-2xl bg-gradient-to-r from-brand-50/60 via-white to-brand-50/60 border border-brand-100">
+    <div id="awards-marquee-track" class="awards-marquee-track px-2">
+      <!-- Primary Set -->
+      <div onclick="openAwardLightbox(0)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(0)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="gawad-saka-2018.jpg" alt="2017–2018 Regional Gawad Saka: Outstanding Small Farmers' Organization" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+1';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2017–2018 Regional Gawad Saka: Outstanding Small Farmers' Organization</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Agriculture — RFO IV-A (2018)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(0)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(0)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="2017–2018 Regional Gawad Saka: Outstanding Small Farmers&#39; Organization" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2017–2018 Regional Gawad Saka: Outstanding Small Farmers' Organization</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Agriculture — RFO IV-A (2018)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(1)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(1)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="2018-gawad-saka.jpg" alt="2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+2';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Province of Quezon — Office of the Provincial Veterinarian (2018)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(1)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(1)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Province of Quezon — Office of the Provincial Veterinarian (2018)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(2)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(2)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="top-10-ssf.jpg" alt="Top 10 Performing Shared Service Facilities (SSF) in Quezon Province" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+3';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Top 10 Performing Shared Service Facilities (SSF) in Quezon Province</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Trade and Industry (DTI-Quezon) (2022)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(2)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(2)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Top 10 Performing Shared Service Facilities (SSF) in Quezon Province" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Top 10 Performing Shared Service Facilities (SSF) in Quezon Province</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Trade and Industry (DTI-Quezon) (2022)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(3)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(3)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="oldest-dairy-2023.jpg" alt="One of the Oldest Dairy Organizations in Southern Luzon Area" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+4';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">One of the Oldest Dairy Organizations in Southern Luzon Area</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority — Southern Luzon Department (2023)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(3)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(3)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="One of the Oldest Dairy Organizations in Southern Luzon Area" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">One of the Oldest Dairy Organizations in Southern Luzon Area</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority — Southern Luzon Department (2023)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(4)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(4)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="cert-brigeskwela-2014.jpg" alt="Certificate of Appreciation — Brigada Eskwela Support" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+5';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Certificate of Appreciation — Brigada Eskwela Support</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Concepcion Ibaba Elementary School, Sariaya, Quezon (2013)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(4)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(4)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Certificate of Appreciation — Brigada Eskwela Support" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Certificate of Appreciation — Brigada Eskwela Support</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Concepcion Ibaba Elementary School, Sariaya, Quezon (2013)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(5)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(5)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="gawad-dairy-2019.jpg" alt="Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+6';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) (2019)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(5)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(5)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) (2019)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(6)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(6)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="koop-bayan-2012.jpg" alt="Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+7';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Office of the Municipal Mayor, Sariaya, Quezon (2018)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(6)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(6)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Office of the Municipal Mayor, Sariaya, Quezon (2018)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(7)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(7)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="nda-outstanding-2018.jpg" alt="Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+8';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) — 15th Dairy Congress (2012)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(7)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(7)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) — 15th Dairy Congress (2012)</p>
-                  </div>
-                </div>
-                <!-- Cloned Set for Seamless Continuous Loop -->
+      <!-- Cloned Set for Seamless Continuous Loop -->
+      <div onclick="openAwardLightbox(0)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(0)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="gawad-saka-2018.jpg" alt="2017–2018 Regional Gawad Saka: Outstanding Small Farmers' Organization" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+1';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2017–2018 Regional Gawad Saka: Outstanding Small Farmers' Organization</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Agriculture — RFO IV-A (2018)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(0)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(0)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="2017–2018 Regional Gawad Saka: Outstanding Small Farmers&#39; Organization" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2017–2018 Regional Gawad Saka: Outstanding Small Farmers' Organization</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Agriculture — RFO IV-A (2018)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(1)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(1)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="2018-gawad-saka.jpg" alt="2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+2';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Province of Quezon — Office of the Provincial Veterinarian (2018)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(1)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(1)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">2018 Provincial Gawad Saka: Outstanding Small Farmer/Fisherfolk Organization</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Province of Quezon — Office of the Provincial Veterinarian (2018)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(2)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(2)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="top-10-ssf.jpg" alt="Top 10 Performing Shared Service Facilities (SSF) in Quezon Province" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+3';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Top 10 Performing Shared Service Facilities (SSF) in Quezon Province</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Trade and Industry (DTI-Quezon) (2022)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(2)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(2)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Top 10 Performing Shared Service Facilities (SSF) in Quezon Province" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Top 10 Performing Shared Service Facilities (SSF) in Quezon Province</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Department of Trade and Industry (DTI-Quezon) (2022)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(3)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(3)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="oldest-dairy-2023.jpg" alt="One of the Oldest Dairy Organizations in Southern Luzon Area" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+4';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">One of the Oldest Dairy Organizations in Southern Luzon Area</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority — Southern Luzon Department (2023)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(3)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(3)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="One of the Oldest Dairy Organizations in Southern Luzon Area" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">One of the Oldest Dairy Organizations in Southern Luzon Area</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority — Southern Luzon Department (2023)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(4)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(4)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="cert-brigeskwela-2014.jpg" alt="Certificate of Appreciation — Brigada Eskwela Support" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+5';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Certificate of Appreciation — Brigada Eskwela Support</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Concepcion Ibaba Elementary School, Sariaya, Quezon (2013)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(4)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(4)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Certificate of Appreciation — Brigada Eskwela Support" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Certificate of Appreciation — Brigada Eskwela Support</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Concepcion Ibaba Elementary School, Sariaya, Quezon (2013)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(5)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(5)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="gawad-dairy-2019.jpg" alt="Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+6';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) (2019)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(5)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(5)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Gawad Dairy 2019 — Highest Dairy Cattle & Milk Production in the Philippines</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) (2019)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(6)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(6)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="koop-bayan-2012.jpg" alt="Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+7';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Office of the Municipal Mayor, Sariaya, Quezon (2018)</p>
+        </div>
+      </div>
 
-                <div onclick="openAwardLightbox(6)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(6)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Bayan ng Sariaya, Quezon</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">Office of the Municipal Mayor, Sariaya, Quezon (2018)</p>
-                  </div>
-                </div>
+      <div onclick="openAwardLightbox(7)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(7)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
+        <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
+          <img src="nda-outstanding-2018.jpg" alt="Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0BA652/ffffff?text=Award+8';" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300">
+          <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
+            <i data-lucide="zoom-in" class="w-3 h-3"></i> View
+          </span>
+        </div>
+        <div class="pt-3 px-1 text-left">
+          <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)</h4>
+          <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) — 15th Dairy Congress (2012)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
-                <div onclick="openAwardLightbox(7)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openAwardLightbox(7)" class="award-banner-card cursor-pointer bg-brand-50/90 hover:bg-white rounded-2xl border border-brand-200 hover:border-[#0BA652] p-3 shadow-xs hover:shadow-md flex flex-col justify-between group">
-                  <div class="relative h-52 w-full rounded-xl overflow-hidden bg-white border border-brand-100 flex items-center justify-center p-2">
-                    <img src="https://placehold.co/400x300/0BA652/ffffff?text=Award+Image" alt="Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)" class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy">
-                    <span class="absolute bottom-2 right-2 bg-brand-900/80 text-white text-[10px] font-bold px-2 py-0.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity flex items-center gap-1">
-                      <i data-lucide="zoom-in" class="w-3 h-3"></i> View
-                    </span>
-                  </div>
-                  <div class="pt-3 px-1 text-left">
-                    <h4 class="font-bold text-brand-900 text-xs sm:text-sm leading-snug line-clamp-2 group-hover:text-[#0BA652] transition">Natatanging Kooperatiba sa Pagatasan (Outstanding Dairy Cooperative)</h4>
-                    <p class="text-[11px] text-gray-500 mt-1 line-clamp-1">National Dairy Authority (NDA) — 15th Dairy Congress (2012)</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+main
 
 
         </div>
@@ -1689,6 +1694,7 @@
             <span class="text-xs font-bold uppercase tracking-widest text-[#0BA652] bg-brand-50 px-3 py-1 rounded-full border border-brand-100">GET INVOLVED</span>
             <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-900 mt-2">Youth Activities & Engagement Programs</h3>
             <p class="text-gray-600 text-sm sm:text-base mt-1">Get hands-on experience, build leadership skills, and launch your agricultural journey through our exciting community events.</p>
+development
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -1811,6 +1817,130 @@
             <div id="trivia-ans-1" class="hidden font-bold text-xs sm:text-sm p-3 rounded-xl"></div>
           </div>
 
+
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-brand-50/60 p-6 rounded-2xl border border-brand-100 flex flex-col justify-between hover:border-brand-300 transition group">
+              <div>
+                <div class="w-12 h-12 rounded-2xl bg-[#0BA652] text-white flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition">
+                  <i data-lucide="calendar" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-bold text-brand-900 text-lg">Annual Youth Dairy Camps</h4>
+                <p class="text-xs sm:text-sm text-gray-600 mt-2 leading-relaxed">
+                  Immersive weekend camps featuring farm tours, livestock handling workshops, and interactive seminars on modern dairy processing.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-brand-200/60 text-xs font-bold text-[#0BA652]">Happening Every Summer</div>
+            </div>
+
+            <div class="bg-brand-50/60 p-6 rounded-2xl border border-brand-100 flex flex-col justify-between hover:border-brand-300 transition group">
+              <div>
+                <div class="w-12 h-12 rounded-2xl bg-[#0BA652] text-white flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition">
+                  <i data-lucide="cpu" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-bold text-brand-900 text-lg">Agri-Tech & Innovation Hackathons</h4>
+                <p class="text-xs sm:text-sm text-gray-600 mt-2 leading-relaxed">
+                  Collaborate with peers to build digital solutions, automated cold-chain monitors, and smart milk collection management trackers.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-brand-200/60 text-xs font-bold text-[#0BA652]">Prizes & Seed Funding</div>
+            </div>
+
+            <div class="bg-brand-50/60 p-6 rounded-2xl border border-brand-100 flex flex-col justify-between hover:border-brand-300 transition group">
+              <div>
+                <div class="w-12 h-12 rounded-2xl bg-[#0BA652] text-white flex items-center justify-center mb-4 shadow-sm group-hover:scale-110 transition">
+                  <i data-lucide="users" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-bold text-brand-900 text-lg">Cooperative Mentorship Program</h4>
+                <p class="text-xs sm:text-sm text-gray-600 mt-2 leading-relaxed">
+                  Pair up with seasoned dairy farmer-members in Sariaya to learn professional livestock management and value-adding techniques.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-brand-200/60 text-xs font-bold text-[#0BA652]">One-on-One Guidance</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KNOWLEDGE HUB & FUN TRIVIAS INFO GRID -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-[#0BA652] bg-brand-50 px-3 py-1 rounded-full border border-brand-100">KNOWLEDGE HUB</span>
+              <h3 class="text-xl font-extrabold text-brand-900 mt-3">Why Dairy Farming is a Smart Career Choice</h3>
+              <p class="text-xs sm:text-sm text-gray-600 mt-2 leading-relaxed">
+                Modern agriculture is no longer just manual labor—it is a tech-driven business. By mastering dairy science, cold-chain preservation, and business management, young entrepreneurs create stable income streams while ensuring food security for the nation.
+              </p>
+            </div>
+
+            <div class="mt-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-start gap-3">
+              <div class="p-2 bg-[#0BA652] text-white rounded-xl shrink-0">
+                <i data-lucide="lightbulb" class="w-5 h-5"></i>
+              </div>
+              <div class="text-xs text-brand-900">
+                <strong>Pro-Tip:</strong> Value-adding (making yogurt or kesong puti) multiplies raw milk profits significantly!
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm space-y-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-[#0BA652] bg-brand-50 px-3 py-1 rounded-full border border-brand-100">FUN TRIVIAS</span>
+            <h3 class="text-xl font-extrabold text-brand-900">Dairy Facts You Should Know</h3>
+
+            <ul class="space-y-3 text-xs sm:text-sm text-gray-700">
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-[#0BA652] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </div>
+                <span><strong>Fast Cooling:</strong> Raw milk must be immediately chilled to maintain its top-grade quality and safety standards.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-[#0BA652] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </div>
+                <span><strong>Nutrition Powerhouse:</strong> High-protein concentrates and quality silage directly help dairy cattle produce richer, healthier milk yields.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-5 h-5 rounded-full bg-emerald-100 text-[#0BA652] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </div>
+                <span><strong>Community Impact:</strong> Cooperative frameworks protect farmers from fluctuating middleman prices, guaranteeing fair returns.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- YOUTH TRIVIA CHALLENGE (MULTIPLE CHOICE) -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-brand-200 shadow-sm space-y-6">
+          
+          <div class="flex items-center justify-between flex-wrap gap-4 border-b border-brand-100 pb-4">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-brand-100 text-[#0BA652] flex items-center justify-center font-bold">
+                <i data-lucide="award" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-extrabold text-brand-900" id="quiz-header">Youth Dairy Trivia Challenge</h3>
+                <p class="text-xs text-gray-500" id="quiz-sub">Test your knowledge and earn Coop Youth points!</p>
+              </div>
+            </div>
+
+            <div class="bg-brand-50 px-4 py-2 rounded-full border border-brand-100 text-xs font-bold text-brand-900">
+              Current Score: <span id="trivia-score-val" class="text-[#0BA652]">0 / 4</span>
+            </div>
+          </div>
+
+          <!-- Question 1 -->
+          <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 space-y-3">
+            <p class="font-bold text-brand-900 text-base">Q1: What is the optimal temperature for raw milk cold storage?</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <button onclick="checkTriviaQuestion(1, 0, this)" class="q1-opt text-left bg-white p-3.5 rounded-xl border border-brand-200 hover:border-[#0BA652] hover:bg-brand-50 transition text-xs sm:text-sm font-semibold text-gray-700 shadow-2xs">A. 4°C or below</button>
+              <button onclick="checkTriviaQuestion(1, 1, this)" class="q1-opt text-left bg-white p-3.5 rounded-xl border border-brand-200 hover:border-[#0BA652] hover:bg-brand-50 transition text-xs sm:text-sm font-semibold text-gray-700 shadow-2xs">B. 15°C to 20°C</button>
+              <button onclick="checkTriviaQuestion(1, 2, this)" class="q1-opt text-left bg-white p-3.5 rounded-xl border border-brand-200 hover:border-[#0BA652] hover:bg-brand-50 transition text-xs sm:text-sm font-semibold text-gray-700 shadow-2xs">C. 25°C room temperature</button>
+            </div>
+            <div id="trivia-ans-1" class="hidden font-bold text-xs sm:text-sm p-3 rounded-xl"></div>
+          </div>
+
+main
           <!-- Question 2 -->
           <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 space-y-3">
             <p class="font-bold text-brand-900 text-base">Q2: Which primary forage grass is widely cultivated in Quezon for dairy cattle feeds?</p>
@@ -1818,6 +1948,8 @@
               <button onclick="checkTriviaQuestion(2, 0, this)" class="q2-opt text-left bg-white p-3.5 rounded-xl border border-brand-200 hover:border-[#0BA652] hover:bg-brand-50 transition text-xs sm:text-sm font-semibold text-gray-700 shadow-2xs">A. Bermuda Grass</button>
               <button onclick="checkTriviaQuestion(2, 1, this)" class="q2-opt text-left bg-white p-3.5 rounded-xl border border-brand-200 hover:border-[#0BA652] hover:bg-brand-50 transition text-xs sm:text-sm font-semibold text-gray-700 shadow-2xs">B. Napier Grass (Pakchong)</button>
               <button onclick="checkTriviaQuestion(2, 2, this)" class="q2-opt text-left bg-white p-3.5 rounded-xl border border-brand-200 hover:border-[#0BA652] hover:bg-brand-50 transition text-xs sm:text-sm font-semibold text-gray-700 shadow-2xs">C. Crabgrass</button>
+ development
+           
             </div>
             <div id="trivia-ans-2" class="hidden font-bold text-xs sm:text-sm p-3 rounded-xl"></div>
           </div>
@@ -1833,6 +1965,7 @@
             <div id="trivia-ans-3" class="hidden font-bold text-xs sm:text-sm p-3 rounded-xl"></div>
           </div>
 
+main
           <!-- Question 4 -->
           <div class="bg-brand-50/50 p-6 rounded-2xl border border-brand-100 space-y-3">
             <p class="font-bold text-brand-900 text-base">Q4: What essential mineral block supplement prevents milk fever in dairy cows?</p>
@@ -2237,19 +2370,36 @@
         <!-- Dashboard View (Logged In) -->
         <div id="portal-dashboard-view" class="hidden space-y-8">
           
-          <!-- User Banner -->
+          <!-- User Banner with Profile Picture Upload -->
           <div class="bg-[#0BA652] rounded-3xl p-6 sm:p-8 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-lg">
             <div class="flex items-center gap-4">
-              <div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center font-bold text-2xl" id="dash-avatar">
-                --
+ development
+              <div class="relative group shrink-0">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/20 flex items-center justify-center font-bold text-2xl overflow-hidden border-2 border-white/60 shadow-md" id="dash-avatar">
+                  --
+                </div>
+                <label for="profile-pic-input" title="Upload Profile Picture" class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-white text-[#0BA652] hover:bg-brand-50 shadow-md flex items-center justify-center cursor-pointer transition">
+                  <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                </label>
+                <input type="file" id="profile-pic-input" accept="image/*" onchange="handleProfilePictureUpload(event)" class="hidden">
+ main
               </div>
               <div>
                 <span class="text-xs text-brand-200 font-bold uppercase tracking-wider" id="dash-welcome">WELCOME BACK, MEMBER</span>
                 <h2 class="text-2xl sm:text-3xl font-extrabold" id="dash-user-name">Loading Member...</h2>
                 <p class="text-xs text-brand-200 mt-0.5" id="dash-id-label">ID: --</p>
+development
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                  <label for="profile-pic-input" class="inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 text-white text-[11px] font-bold px-3 py-1 rounded-full border border-white/25 cursor-pointer transition">
+                    <i data-lucide="upload" class="w-3 h-3"></i>
+                    <span id="profile-pic-btn-label">Upload Profile Picture</span>
+                  </label>
+                  <span id="profile-pic-status" class="text-[11px] text-emerald-100 font-semibold"></span>
+                </div>
+main
               </div>
             </div>
-            <button onclick="logout()" class="bg-white/10 hover:bg-white/20 text-white font-semibold text-xs px-4 py-2 rounded-full border border-white/20 transition">
+            <button onclick="logout()" class="bg-white/10 hover:bg-white/20 text-white font-semibold text-xs px-4 py-2 rounded-full border border-white/20 transition self-end sm:self-center">
               Sign Out
             </button>
           </div>
@@ -2392,6 +2542,7 @@
                         <option value="years">Year(s)</option>
                       </select>
                     </div>
+development
                   </div>
 
                   <!-- Annual Interest Rate (%) -->
@@ -2400,6 +2551,7 @@
                     <input id="loan-rate-annual" type="number" readonly placeholder="Fixed rate" class="w-full rounded-xl border border-gray-200 bg-gray-50 text-gray-500 px-4 py-3 text-sm focus:outline-none">
                   </div>
 
+main
                   <!-- Monthly Interest Rate (%) -->
                   <div>
                     <label for="loan-rate-monthly" class="block text-sm font-bold text-brand-900 mb-2">Monthly Interest Rate (% / Month)</label>
@@ -2498,7 +2650,106 @@
               <h4 class="font-extrabold text-brand-900 mb-3">My Loan Applications</h4>
               <div id="loan-applications-list" class="space-y-3">
                 <p class="text-sm text-gray-500">Loading loan records...</p>
+development
               </div>
+            </div>
+          </section>
+          
+          <!-- SHARE FARMER SUCCESS STORY & RATE COOPERATIVE -->
+          <section id="member-story-rating-section" class="bg-white rounded-3xl border border-brand-200 shadow-sm overflow-hidden">
+            <div class="p-6 sm:p-8 border-b border-brand-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-gradient-to-r from-brand-50/80 to-white">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-[#0BA652]">Community Voice &amp; Feedback</span>
+                <h3 class="text-2xl font-extrabold text-brand-900 mt-1">Share Your Farmer Success Story &amp; Rate the Cooperative</h3>
+                <p class="text-sm text-gray-500 mt-1">Inspire fellow members by posting your dairy journey in Farmer Success Stories and rating our cooperative services.</p>
+main
+              </div>
+              <span class="inline-flex items-center gap-1.5 bg-amber-50 text-amber-800 border border-amber-200 px-3.5 py-2 rounded-full text-xs font-bold self-start sm:self-auto">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i> Featured on Home Page
+              </span>
+            </div>
+
+            <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <form id="farmer-story-form" onsubmit="submitFarmerSuccessStory(event)" class="lg:col-span-2 space-y-5">
+                <!-- Interactive 5-Star Rating -->
+                <div>
+                  <label class="block text-sm font-bold text-brand-900 mb-2">Rate Palcon Dairy Multi-Purpose Cooperative *</label>
+                  <div class="flex flex-wrap items-center gap-3">
+                    <div id="coop-star-rating" class="flex items-center gap-1.5" role="radiogroup" aria-label="Cooperative Rating">
+                      <button type="button" onclick="setCoopRating(1)" data-star="1" aria-label="1 Star" class="coop-star-btn p-1.5 rounded-xl border border-brand-100 bg-brand-50/50 hover:bg-amber-50 transition cursor-pointer">
+                        <i data-lucide="star" class="w-6 h-6 fill-amber-400 text-amber-400"></i>
+                      </button>
+                      <button type="button" onclick="setCoopRating(2)" data-star="2" aria-label="2 Stars" class="coop-star-btn p-1.5 rounded-xl border border-brand-100 bg-brand-50/50 hover:bg-amber-50 transition cursor-pointer">
+                        <i data-lucide="star" class="w-6 h-6 fill-amber-400 text-amber-400"></i>
+                      </button>
+                      <button type="button" onclick="setCoopRating(3)" data-star="3" aria-label="3 Stars" class="coop-star-btn p-1.5 rounded-xl border border-brand-100 bg-brand-50/50 hover:bg-amber-50 transition cursor-pointer">
+                        <i data-lucide="star" class="w-6 h-6 fill-amber-400 text-amber-400"></i>
+                      </button>
+                      <button type="button" onclick="setCoopRating(4)" data-star="4" aria-label="4 Stars" class="coop-star-btn p-1.5 rounded-xl border border-brand-100 bg-brand-50/50 hover:bg-amber-50 transition cursor-pointer">
+                        <i data-lucide="star" class="w-6 h-6 fill-amber-400 text-amber-400"></i>
+                      </button>
+                      <button type="button" onclick="setCoopRating(5)" data-star="5" aria-label="5 Stars" class="coop-star-btn p-1.5 rounded-xl border border-brand-100 bg-brand-50/50 hover:bg-amber-50 transition cursor-pointer">
+                        <i data-lucide="star" class="w-6 h-6 fill-amber-400 text-amber-400"></i>
+                      </button>
+                    </div>
+                    <input type="hidden" id="story-rating-value" value="5">
+                    <span id="coop-rating-label" class="text-xs font-extrabold text-[#0BA652] bg-brand-50 border border-brand-200 px-3 py-1.5 rounded-full">5 / 5 — Excellent</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="story-member-role" class="block text-sm font-bold text-brand-900 mb-2">Role / Barangay *</label>
+                    <input id="story-member-role" type="text" required maxlength="100" placeholder="e.g. Dairy Farmer | Brgy. Concepcion Palasan" class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm focus:outline-none focus:border-[#0BA652]">
+                  </div>
+                  <div>
+                    <label for="story-badge-text" class="block text-sm font-bold text-brand-900 mb-2">Membership Highlight Badge</label>
+                    <input id="story-badge-text" type="text" maxlength="60" placeholder="e.g. Active Member / Micro-Loan Beneficiary" class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm focus:outline-none focus:border-[#0BA652]">
+                  </div>
+                  <div>
+                    <label for="story-metric-label" class="block text-sm font-bold text-brand-900 mb-2">Achievement Label (Optional)</label>
+                    <input id="story-metric-label" type="text" maxlength="60" placeholder="e.g. Daily Yield Increase / Farm Growth" class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm focus:outline-none focus:border-[#0BA652]">
+                  </div>
+                  <div>
+                    <label for="story-metric-value" class="block text-sm font-bold text-brand-900 mb-2">Achievement Highlight (Optional)</label>
+                    <input id="story-metric-value" type="text" maxlength="60" placeholder="e.g. 15L → 42L Daily" class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm focus:outline-none focus:border-[#0BA652]">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="story-content" class="block text-sm font-bold text-brand-900 mb-2">Your Story &amp; Cooperative Review *</label>
+                  <textarea id="story-content" rows="4" required maxlength="600" placeholder="Share how Palcon Dairy Multi-Purpose Cooperative helped your dairy farm, milk income, or family..." class="w-full rounded-xl border border-gray-200 px-4 py-3 text-sm focus:outline-none focus:border-[#0BA652]"></textarea>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <label class="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-brand-900 cursor-pointer">
+                    <input type="checkbox" id="story-publish-public" checked class="accent-[#0BA652] w-4 h-4">
+                    <span>Post publicly in Farmer Success Stories on the Home Page</span>
+                  </label>
+                  <button type="submit" id="btn-submit-story" class="cta-emboss-primary text-white font-extrabold py-3 px-6 rounded-full text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                    <span>Post Story &amp; Rating</span>
+                  </button>
+                </div>
+
+                <div id="story-submit-alert" role="status" class="hidden rounded-xl p-4 text-sm font-semibold"></div>
+              </form>
+
+              <aside class="bg-brand-50/70 rounded-2xl p-5 border border-brand-100 flex flex-col justify-between space-y-4">
+                <div>
+                  <h4 class="font-extrabold text-brand-900 text-sm uppercase tracking-wider flex items-center gap-2">
+                    <i data-lucide="message-square-quote" class="w-4 h-4 text-[#0BA652]"></i> My Submitted Stories
+                  </h4>
+                  <p class="text-xs text-gray-500 mt-1">Your profile picture and name are automatically attached when you post.</p>
+                  <div id="member-stories-list" class="mt-3 space-y-2.5 max-h-64 overflow-y-auto custom-scrollbar pr-1">
+                    <p class="text-xs text-gray-500">No stories posted yet.</p>
+                  </div>
+                </div>
+                <button type="button" onclick="switchTab('home'); setTimeout(() => document.getElementById('farmer-stories-grid')?.scrollIntoView({behavior:'smooth'}), 150);" class="w-full py-2.5 px-4 rounded-full border border-brand-200 bg-white hover:bg-brand-50 text-brand-900 font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+                  <span>View Farmer Success Stories</span>
+                  <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 text-[#0BA652]"></i>
+                </button>
+              </aside>
             </div>
           </section>
 
@@ -2973,6 +3224,7 @@
             <strong>Registration:</strong> Free for all active PDMPC members and youth trainees. Visit the Cooperative Office or register through your area technician.
           </div>
         `
+ development
       }
     };
 
@@ -3010,6 +3262,7 @@
         ctaBtn.onclick = article.ctaAction;
       }
 
+main
       modal.classList.remove('hidden');
       document.body.classList.add('overflow-hidden');
       if (window.lucide) lucide.createIcons();
@@ -3365,6 +3618,7 @@
         }
         return;
       }
+development
 
       const memberCodeInput = document.getElementById('checkout-member-id')?.value.trim();
       const fullNameInput = document.getElementById('checkout-full-name')?.value.trim();
@@ -3677,8 +3931,11 @@
           .ilike('email', authUser.email)
           .maybeSingle();
         memberRow = byEmail;
+main
       }
 
+ development
+ 
       if (!memberRow && fallbackIdentifier && !fallbackIdentifier.includes('@')) {
         const { data: byCode } = await sb
           .from('members')
@@ -3762,6 +4019,7 @@
         }
       }
     }
+     
 
     function syncUserDetailsAcrossForms() {
       const memberInput = document.getElementById('checkout-member-id');
@@ -3902,6 +4160,7 @@
           minute: '2-digit'
         });
 
+ main
         const logoSrc = await getEmbeddableLogoDataUrl();
         const refCodeSafe = escapeHtml(wd.reference_code || 'APPROVED-WD');
         const safeFileRef = String(wd.reference_code || 'Withdrawal-Slip').replace(/[^a-zA-Z0-9_-]/g, '_');
@@ -4584,6 +4843,10 @@
 
       const loginBtnText = document.getElementById('login-btn-text');
       if (loginBtnText) loginBtnText.innerText = currentLang === 'en' ? 'Login' : 'Mag-login';
+ development
+      const mobileLoginTextEl = document.getElementById('mobile-login-text');
+      if (mobileLoginTextEl) mobileLoginTextEl.innerText = currentLang === 'en' ? 'Member Login & Portal' : 'Mag-login at Portal ng Kasapi';
+ main
       const storeCreditEl = document.getElementById('store-credit-line');
       if (storeCreditEl) storeCreditEl.innerText = 'Sign in to view';
       document.getElementById('portal-dashboard-view').classList.add('hidden');
@@ -6394,6 +6657,432 @@
       updateText('ft-contact', 'ftContact');
     }
 
+ development
+    // 8B. Member Profile Picture Upload & Avatar Renderer
+    function renderDashboardAvatar() {
+      const avatarEl = document.getElementById('dash-avatar');
+      if (!avatarEl || !currentUser) return;
+      if (currentUser.avatarUrl) {
+        avatarEl.innerHTML = `<img src="${escapeHtml(currentUser.avatarUrl)}" alt="${escapeHtml(currentUser.name)}" class="w-full h-full object-cover">`;
+      } else {
+        avatarEl.textContent = currentUser.avatar || '--';
+      }
+    }
+
+    function compressImageToDataUrl(file, maxSize = 360, quality = 0.82) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = function(evt) {
+          const img = new Image();
+          img.onload = function() {
+            const canvas = document.createElement('canvas');
+            let w = img.width;
+            let h = img.height;
+            if (w > h) {
+              if (w > maxSize) {
+                h = Math.round((h * maxSize) / w);
+                w = maxSize;
+              }
+            } else {
+              if (h > maxSize) {
+                w = Math.round((w * maxSize) / h);
+                h = maxSize;
+              }
+            }
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = () => reject(new Error('Invalid image file.'));
+          img.src = evt.target.result;
+        };
+        reader.onerror = () => reject(new Error('Failed to read image file.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleProfilePictureUpload(event) {
+      const file = event.target?.files?.[0];
+      const statusEl = document.getElementById('profile-pic-status');
+      const btnLabel = document.getElementById('profile-pic-btn-label');
+      if (!file || !currentUser) return;
+
+      if (!file.type.startsWith('image/')) {
+        if (statusEl) statusEl.textContent = 'Please select a valid image file.';
+        return;
+      }
+
+      if (btnLabel) btnLabel.textContent = 'Uploading...';
+      if (statusEl) statusEl.textContent = '';
+
+      try {
+        let finalPhotoUrl = '';
+
+        // 1. Try uploading to Supabase Storage bucket `member-avatars` if configured
+        if (sb && sb.storage) {
+          try {
+            const ext = (file.name.split('.').pop() || 'jpg').toLowerCase();
+            const ownerKey = currentUser.authId || currentUser.dbId || currentUser.memberCode || 'member';
+            const filePath = `${ownerKey}/avatar_${Date.now()}.${ext}`;
+            const { error: uploadErr } = await sb.storage
+              .from('member-avatars')
+              .upload(filePath, file, { upsert: true, contentType: file.type });
+
+            if (!uploadErr) {
+              const { data: pubData } = sb.storage.from('member-avatars').getPublicUrl(filePath);
+              if (pubData?.publicUrl) {
+                finalPhotoUrl = pubData.publicUrl;
+              }
+            }
+          } catch (storageErr) {
+            console.warn('Storage upload fallback to compressed data URL:', storageErr);
+          }
+        }
+
+        // 2. Fallback to compressed JPEG data URL so profile picture always works out-of-the-box
+        if (!finalPhotoUrl) {
+          finalPhotoUrl = await compressImageToDataUrl(file, 360, 0.82);
+        }
+
+        currentUser.avatarUrl = finalPhotoUrl;
+        renderDashboardAvatar();
+
+        // Persist locally per member
+        const storageKey = currentUser.dbId || currentUser.authId || currentUser.memberCode;
+        if (storageKey) {
+          try {
+            localStorage.setItem('palcon_avatar_' + storageKey, finalPhotoUrl);
+          } catch (e) {}
+        }
+
+        // Save to Supabase Auth user_metadata & members table if column exists
+        if (sb) {
+          try {
+            await sb.auth.updateUser({ data: { avatar_url: finalPhotoUrl } });
+          } catch (authMetaErr) {
+            console.warn('Auth metadata avatar update skipped:', authMetaErr);
+          }
+
+          if (currentUser.dbId) {
+            const { error: dbErr } = await sb
+              .from('members')
+              .update({ avatar_url: finalPhotoUrl })
+              .eq('id', currentUser.dbId);
+            if (dbErr && /column .* does not exist/i.test(dbErr.message || '')) {
+              await sb
+                .from('members')
+                .update({ profile_picture_url: finalPhotoUrl })
+                .eq('id', currentUser.dbId);
+            }
+          }
+        }
+
+        if (statusEl) statusEl.textContent = 'Profile picture updated!';
+      } catch (err) {
+        console.error('Profile picture upload error:', err);
+        if (statusEl) statusEl.textContent = 'Could not update photo. Try a smaller image.';
+      } finally {
+        if (btnLabel) btnLabel.textContent = 'Change Profile Picture';
+        event.target.value = '';
+      }
+    }
+
+    // 8C. Cooperative Rating & Farmer Success Stories Submission
+    const COOP_RATING_LABELS = {
+      1: '1 / 5 — Needs Improvement',
+      2: '2 / 5 — Fair',
+      3: '3 / 5 — Good',
+      4: '4 / 5 — Very Good',
+      5: '5 / 5 — Excellent'
+    };
+
+    function setCoopRating(rating) {
+      const val = Math.min(5, Math.max(1, Number(rating) || 5));
+      const hiddenInput = document.getElementById('story-rating-value');
+      const labelEl = document.getElementById('coop-rating-label');
+      if (hiddenInput) hiddenInput.value = String(val);
+      if (labelEl) labelEl.textContent = COOP_RATING_LABELS[val] || `${val} / 5`;
+
+      document.querySelectorAll('.coop-star-btn').forEach(btn => {
+        const starNum = Number(btn.getAttribute('data-star'));
+        const icon = btn.querySelector('svg, i');
+        if (starNum <= val) {
+          btn.classList.add('border-amber-300', 'bg-amber-50');
+          btn.classList.remove('border-brand-100', 'bg-brand-50/50');
+          if (icon) {
+            icon.classList.add('fill-amber-400', 'text-amber-400');
+            icon.classList.remove('text-gray-300');
+          }
+        } else {
+          btn.classList.remove('border-amber-300', 'bg-amber-50');
+          btn.classList.add('border-brand-100', 'bg-brand-50/50');
+          if (icon) {
+            icon.classList.remove('fill-amber-400', 'text-amber-400');
+            icon.classList.add('text-gray-300');
+          }
+        }
+      });
+    }
+
+    function getLocalFarmerStories() {
+      try {
+        const raw = localStorage.getItem('palcon_farmer_stories');
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveLocalFarmerStory(storyObj) {
+      try {
+        const existing = getLocalFarmerStories();
+        existing.unshift(storyObj);
+        localStorage.setItem('palcon_farmer_stories', JSON.stringify(existing.slice(0, 30)));
+      } catch (e) {}
+    }
+
+    function buildStarIconsHtml(ratingCount) {
+      const count = Math.min(5, Math.max(1, Number(ratingCount) || 5));
+      let starsHtml = '';
+      for (let i = 1; i <= 5; i++) {
+        if (i <= count) {
+          starsHtml += '<i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>';
+        } else {
+          starsHtml += '<i data-lucide="star" class="w-4 h-4 text-gray-300"></i>';
+        }
+      }
+      return starsHtml;
+    }
+
+    function createSuccessStoryCardHtml(story) {
+      const rating = Math.min(5, Math.max(1, Number(story.rating) || 5));
+      const badge = escapeHtml(story.badge_text || 'Active Member');
+      const quote = escapeHtml(story.story_text || '');
+      const metricLabel = escapeHtml(story.metric_label || 'Cooperative Rating');
+      const metricValue = escapeHtml(story.metric_value || `${rating}.0 / 5.0 ★`);
+      const memberName = escapeHtml(story.member_name || 'Cooperative Member');
+      const memberRole = escapeHtml(story.member_role || 'Dairy Farmer | PDMPC Member');
+      const initials = memberName.split(/\s+/).map(p => p[0]).slice(0, 2).join('').toUpperCase() || 'PD';
+      const fallbackAvatar = `https://placehold.co/100x100/0BA652/ffffff?text=${encodeURIComponent(initials)}`;
+      const avatarSrc = escapeHtml(story.avatar_url || fallbackAvatar);
+
+      return `
+        <div class="dynamic-story-card bg-[#f0f7f2] rounded-3xl p-6 sm:p-8 border border-brand-200 shadow-xs hover:shadow-md transition flex flex-col justify-between relative group">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="flex text-amber-400 gap-1" title="Rated ${rating} out of 5">
+                ${buildStarIconsHtml(rating)}
+              </div>
+              <span class="bg-brand-100 text-brand-800 font-bold text-[11px] px-2.5 py-1 rounded-full border border-brand-200">
+                ${badge}
+              </span>
+            </div>
+
+            <p class="text-brand-900 text-sm sm:text-base leading-relaxed italic font-medium mb-6">
+              "${quote}"
+            </p>
+
+            <div class="bg-white p-3.5 rounded-2xl border border-brand-100 mb-6 flex items-center justify-between">
+              <div>
+                <div class="text-xs text-gray-500 font-semibold">${metricLabel}</div>
+                <div class="text-lg font-black text-[#0BA652]">${metricValue}</div>
+              </div>
+              <div class="w-9 h-9 rounded-full bg-brand-50 flex items-center justify-center text-[#0BA652]">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 pt-4 border-t border-brand-200/60">
+            <img src="${avatarSrc}" alt="${memberName}" class="w-14 h-14 rounded-full object-cover border-2 border-[#0BA652]" onerror="this.onerror=null; this.src='${fallbackAvatar}';">
+            <div>
+              <h4 class="font-bold text-brand-900 text-base">${memberName}</h4>
+              <p class="text-xs font-semibold text-[#0BA652]">${memberRole}</p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    async function loadPublicFarmerStories() {
+      const grid = document.getElementById('farmer-stories-grid');
+      if (!grid) return;
+
+      grid.querySelectorAll('.dynamic-story-card').forEach(el => el.remove());
+
+      let dbStories = [];
+      if (sb) {
+        try {
+          const { data, error } = await sb
+            .from('farmer_success_stories')
+            .select('*')
+            .eq('is_published', true)
+            .order('created_at', { ascending: false })
+            .limit(9);
+          if (!error && Array.isArray(data)) {
+            dbStories = data;
+          }
+        } catch (err) {
+          console.warn('Farmer stories DB fetch fallback:', err);
+        }
+      }
+
+      const localStories = getLocalFarmerStories().filter(s => s.is_published !== false);
+      const seenRefs = new Set(dbStories.map(s => s.story_ref || s.id));
+      const merged = [
+        ...dbStories,
+        ...localStories.filter(s => !seenRefs.has(s.story_ref || s.id))
+      ];
+
+      if (merged.length > 0) {
+        const dynamicHtml = merged.map(createSuccessStoryCardHtml).join('');
+        grid.insertAdjacentHTML('afterbegin', dynamicHtml);
+        if (window.lucide) lucide.createIcons();
+      }
+    }
+
+    async function renderMemberStories() {
+      const listEl = document.getElementById('member-stories-list');
+      if (!listEl || !currentUser) return;
+
+      let stories = [];
+      if (sb && currentUser.dbId) {
+        try {
+          const { data, error } = await sb
+            .from('farmer_success_stories')
+            .select('*')
+            .eq('member_id', currentUser.dbId)
+            .order('created_at', { ascending: false })
+            .limit(10);
+          if (!error && Array.isArray(data)) {
+            stories = data;
+          }
+        } catch (e) {}
+      }
+
+      const localMine = getLocalFarmerStories().filter(
+        s => s.member_code === currentUser.memberCode || s.member_id === currentUser.dbId
+      );
+      const seen = new Set(stories.map(s => s.story_ref || s.id));
+      const combined = [...stories, ...localMine.filter(s => !seen.has(s.story_ref || s.id))];
+
+      if (!combined.length) {
+        listEl.innerHTML = '<p class="text-xs text-gray-500">No stories posted yet.</p>';
+        return;
+      }
+
+      listEl.innerHTML = combined.map(st => {
+        const dt = st.created_at ? new Date(st.created_at).toLocaleDateString('en-PH') : 'Today';
+        const rating = Number(st.rating || 5);
+        return `
+          <div class="bg-white rounded-xl p-3 border border-brand-200/80 space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-extrabold text-amber-600">${'★'.repeat(rating)}${'☆'.repeat(5 - rating)} (${rating}/5)</span>
+              <span class="text-[10px] font-bold text-[#0BA652] bg-brand-50 px-2 py-0.5 rounded-full">${st.is_published !== false ? 'Published' : 'Private'}</span>
+            </div>
+            <p class="text-xs text-gray-700 line-clamp-2 italic">"${escapeHtml(st.story_text || '')}"</p>
+            <p class="text-[10px] text-gray-400">${escapeHtml(dt)}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function submitFarmerSuccessStory(event) {
+      event.preventDefault();
+      const alertBox = document.getElementById('story-submit-alert');
+      const btn = document.getElementById('btn-submit-story');
+
+      if (!currentUser) {
+        if (alertBox) {
+          alertBox.className = 'rounded-xl p-4 text-sm font-semibold bg-red-100 text-red-800';
+          alertBox.textContent = 'Please sign in to your Member Portal first.';
+        }
+        return;
+      }
+
+      const rating = Number(document.getElementById('story-rating-value')?.value || 5);
+      const memberRole = document.getElementById('story-member-role')?.value.trim();
+      const badgeText = document.getElementById('story-badge-text')?.value.trim() || currentUser.roleTitle || 'Active Member';
+      const metricLabel = document.getElementById('story-metric-label')?.value.trim() || 'Cooperative Rating';
+      const metricValue = document.getElementById('story-metric-value')?.value.trim() || `${rating}.0 / 5.0 ★`;
+      const storyText = document.getElementById('story-content')?.value.trim();
+      const isPublished = Boolean(document.getElementById('story-publish-public')?.checked);
+
+      if (!memberRole || !storyText) {
+        if (alertBox) {
+          alertBox.className = 'rounded-xl p-4 text-sm font-semibold bg-red-100 text-red-800';
+          alertBox.textContent = 'Please fill in your Role / Barangay and your story.';
+        }
+        return;
+      }
+
+      if (btn) {
+        btn.disabled = true;
+        btn.innerHTML = '<span>Posting...</span>';
+      }
+
+      const storyRef = 'STORY-' + Date.now();
+      const storyRecord = {
+        story_ref: storyRef,
+        member_id: currentUser.dbId || null,
+        member_code: currentUser.memberCode,
+        member_name: currentUser.name,
+        member_role: memberRole,
+        badge_text: badgeText,
+        metric_label: metricLabel,
+        metric_value: metricValue,
+        rating: rating,
+        story_text: storyText,
+        avatar_url: currentUser.avatarUrl || '',
+        is_published: isPublished,
+        created_at: new Date().toISOString()
+      };
+
+      try {
+        let savedToDb = false;
+        if (sb) {
+          const { error } = await sb.from('farmer_success_stories').insert([storyRecord]);
+          if (!error) {
+            savedToDb = true;
+          } else {
+            console.warn('Supabase farmer_success_stories insert fallback:', error.message);
+          }
+        }
+
+        if (!savedToDb) {
+          saveLocalFarmerStory(storyRecord);
+        }
+
+        document.getElementById('farmer-story-form').reset();
+        setCoopRating(5);
+
+        await Promise.all([renderMemberStories(), loadPublicFarmerStories()]);
+
+        if (alertBox) {
+          alertBox.className = 'rounded-xl p-4 text-sm font-semibold bg-green-100 text-green-800';
+          alertBox.textContent = isPublished
+            ? `Thank you, ${currentUser.firstName}! Your ${rating}-star rating and Farmer Success Story are now live on the Home Page.`
+            : `Thank you, ${currentUser.firstName}! Your ${rating}-star cooperative feedback has been recorded.`;
+        }
+      } catch (err) {
+        console.error('Story submission error:', err);
+        if (alertBox) {
+          alertBox.className = 'rounded-xl p-4 text-sm font-semibold bg-red-100 text-red-800';
+          alertBox.textContent = 'Unable to submit your story right now. Please try again.';
+        }
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.innerHTML = '<i data-lucide="send" class="w-4 h-4"></i><span>Post Story &amp; Rating</span>';
+          if (window.lucide) lucide.createIcons();
+        }
+      }
+    }
+
+ main
     // 9. Initialization on Page Load
     document.addEventListener('DOMContentLoaded', async function() {
       if (window.lucide) {
@@ -6433,26 +7122,75 @@
       updateLoanEstimate();
       updateCartUI();
 
-      // Restore existing Supabase session if signed in
+development
+      // Helper to activate member portal session & clean URL auth tokens
+      async function activateSignedInMemberSession(authUser, fallbackIdentifier = '') {
+        if (!authUser) return;
+        const memberRow = await fetchMemberProfile(authUser, fallbackIdentifier);
+        currentUser = buildMemberUserObject(memberRow, authUser);
+
+        const loginBtnText = document.getElementById('login-btn-text');
+        if (loginBtnText) loginBtnText.innerText = currentUser.firstName || currentUser.name;
+
+        const storeCreditEl = document.getElementById('store-credit-line');
+        if (storeCreditEl) storeCreditEl.innerText = formatPHP(currentUser.creditLimit);
+
+        if (window.location.hash && /access_token=|refresh_token=|error=/.test(window.location.hash)) {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        } else if (window.location.search && /[?&](code|token_hash|type)=/.test(window.location.search)) {
+          history.replaceState(null, '', window.location.pathname);
+        }
+
+        switchTab('portal');
+        await renderDashboard();
+      }
+
+      // Restore existing Supabase session & handle email confirmation redirect auto sign-in
       if (sb) {
+        const hasAuthRedirectParams =
+          (window.location.hash && /access_token=|refresh_token=|type=signup/.test(window.location.hash)) ||
+          (window.location.search && /[?&](code|token_hash|type)=/.test(window.location.search));
+
+        sb.auth.onAuthStateChange(async (event, session) => {
+          if ((event === 'SIGNED_IN' || event === 'USER_UPDATED') && session?.user) {
+            if (!currentUser || currentUser.authId !== session.user.id) {
+              try {
+                await activateSignedInMemberSession(session.user);
+              } catch (authChangeErr) {
+                console.error('Auth state change error:', authChangeErr);
+              }
+            }
+          } else if (event === 'SIGNED_OUT') {
+            currentUser = null;
+          }
+        });
+
         try {
           const { data: { session } } = await sb.auth.getSession();
           if (session?.user) {
-            const memberRow = await fetchMemberProfile(session.user);
-            currentUser = buildMemberUserObject(memberRow, session.user);
-            const loginBtnText = document.getElementById('login-btn-text');
-            if (loginBtnText) loginBtnText.innerText = currentUser.memberCode;
-            const storeCreditEl = document.getElementById('store-credit-line');
-            if (storeCreditEl) storeCreditEl.innerText = formatPHP(currentUser.creditLimit);
-            await renderDashboard();
+            if (hasAuthRedirectParams) {
+              await activateSignedInMemberSession(session.user);
+            } else {
+              const memberRow = await fetchMemberProfile(session.user);
+              currentUser = buildMemberUserObject(memberRow, session.user);
+              const loginBtnText = document.getElementById('login-btn-text');
+              if (loginBtnText) loginBtnText.innerText = currentUser.firstName || currentUser.name;
+              const storeCreditEl = document.getElementById('store-credit-line');
+              if (storeCreditEl) storeCreditEl.innerText = formatPHP(currentUser.creditLimit);
+              await renderDashboard();
+            }
+ main
           }
         } catch (sessionErr) {
           console.error('Session restore check:', sessionErr);
         }
       }
 
-      // Initialize Coop Store view
+ development
+      // Initialize Coop Store view & Public Farmer Success Stories
       loadStoreCatalog();
+      loadPublicFarmerStories();
+main
 
       // 10. Hero Multi-Image Transition Slideshow
       (function initHeroSlideshow() {
